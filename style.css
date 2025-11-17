@@ -1,0 +1,153 @@
+/* Root variables for colors */
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --accent1: #6c63ff;
+  --accent2: #00d1c1;
+  --card: #f2f2f2;
+  --gradient: linear-gradient(135deg, #6c63ff, #00d1c1);
+}
+
+/* Dark theme override */
+.dark {
+  --bg: #0d0d0d;
+  --text: #ffffff;
+  --card: #1e1e1e;
+  --gradient: linear-gradient(135deg, #4c44d8, #00a89d);
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s ease;
+}
+
+/* NAVIGATION BAR CONTAINER */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+/* LOGO STYLE */
+.logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--text);
+}
+
+/* NAV LINKS - FLEX HORIZONTAL CENTERED */
+.nav-links {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+}
+
+/* LINKS STYLE */
+.nav-links li a {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--text);
+  font-size: 1rem;
+  padding: 5px 10px;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: var(--accent1);
+}
+
+/* HERO */
+header {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.highlight {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: var(--gradient);
+  color: #fff;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+/* Section */
+.section {
+  padding: 80px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+/* Project Cards */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  padding: 20px;
+  background: var(--card);
+  border-radius: 15px;
+  border-left: 6px solid var(--accent1);
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-left-color: var(--accent2);
+}
+
+/* Contact box */
+.contact-box {
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+/* Theme Toggle */
+.theme-toggle {
+  position: fixed;
+  right: 20px;
+  top: 90px;
+  padding: 10px;
+  border-radius: 50%;
+  background: var(--accent1);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
